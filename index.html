@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JITHIN K — Mobile App Developer | Step Inside My Mobile World</title>
+  <meta name="description" content="Jithin K — Mobile App Developer building reliable Android and iOS apps for sales, live delivery tracking, e-commerce, and daily business operations." />
+
+  <!-- Typography: Editorial Display Serif (Cinzel) + Ultra-Clean Modern Sans (Space Grotesk & Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Top Electric-Lime Scroll Filament -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- 3D Perspective Spatial Warp Canvas (#093E78 + #C8FF1A) -->
+  <canvas id="atmosphere-canvas" aria-hidden="true"></canvas>
+
+  <!-- Custom Magnetic Cursor (Desktop only) -->
+  <div class="cursor-dot" id="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" id="cursor-ring" aria-hidden="true"></div>
+
+  <!-- Floating Glass Navigation Pill -->
+  <header class="nav" id="navbar">
+    <a href="#hero" class="nav__brand magnetic" data-strength="0.18">
+      <span class="nav__brand-dot" aria-hidden="true"></span>
+      <span class="nav__brand-main">JITHIN K</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary navigation">
+      <a href="#portal" class="nav__link">Inside Mobile</a>
+      <a href="#systems" class="nav__link">Live Apps</a>
+      <a href="#journey" class="nav__link">Experience</a>
+      <a href="#stack" class="nav__link">Skills</a>
+      <a href="#contact" class="nav__link">Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <a href="https://github.com/jithinkjclt" target="_blank" rel="noopener noreferrer" class="nav__icon-btn magnetic" aria-label="GitHub Profile" title="GitHub">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+        </svg>
+      </a>
+      <a href="https://www.linkedin.com/in/jithincalicut/" target="_blank" rel="noopener noreferrer" class="nav__icon-btn magnetic" aria-label="LinkedIn Profile" title="LinkedIn">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+          <rect x="2" y="9" width="4" height="12"></rect>
+          <circle cx="4" cy="4" r="2"></circle>
+        </svg>
+      </a>
+      <button class="nav__menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <nav class="mobile-drawer__nav">
+      <a href="#portal" class="mobile-drawer__link">Inside Mobile</a>
+      <a href="#systems" class="mobile-drawer__link">Live Apps</a>
+      <a href="#journey" class="mobile-drawer__link">Experience</a>
+      <a href="#stack" class="mobile-drawer__link">Skills</a>
+      <a href="#contact" class="mobile-drawer__link">Contact</a>
+    </nav>
+    <div class="mobile-drawer__meta">
+      <a href="https://www.linkedin.com/in/jithincalicut/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      <a href="https://github.com/jithinkjclt" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- =====================================================
+         HERO — IMMERSIVE MOBILE WORLD ENTRANCE
+         ===================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero__ambient" aria-hidden="true">
+        <div class="hero__grid-floor"></div>
+        <div class="hero__glow hero__glow--blue"></div>
+        <div class="hero__glow hero__glow--lime"></div>
+      </div>
+
+      <div class="container hero__layout">
+        <!-- Left: Commanding Identity + Plain-English Impact -->
+        <div class="hero__copy">
+          <div class="hero__status reveal-hero">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Mobile App Developer · Elanadu Milk Pvt Ltd</span>
+          </div>
+
+          <h1 class="hero__name reveal-hero">JITHIN K</h1>
+
+          <p class="hero__headline reveal-hero">
+            Step inside the mobile apps that businesses <span class="text-lime">depend on</span> every day.
+          </p>
+
+          <p class="hero__lead reveal-hero">
+            I design and build fast Android &amp; iOS apps for live delivery tracking, instant receipt billing, online shopping, and sales teams — engineered to work smoothly even without internet.
+          </p>
+
+          <div class="hero__cta-row reveal-hero">
+            <a href="#portal" class="pill-btn pill-btn--lime magnetic" data-strength="0.22">
+              <span>Enter the Mobile World</span>
+              <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>
+            </a>
+            <a href="#contact" class="pill-btn pill-btn--ghost magnetic" data-strength="0.18">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero__stats reveal-hero">
+            <div class="hero-stat">
+              <span class="hero-stat__num">2.5+ Yrs</span>
+              <span class="hero-stat__lbl">Shipping Real Apps</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__num text-lime">85+</span>
+              <span class="hero-stat__lbl">Screens in One App</span>
+            </div>
+            <div class="hero-stat">
+              <span class="hero-stat__num" data-count="9169" data-suffix="+">9,169+</span>
+              <span class="hero-stat__lbl">LinkedIn Followers</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Unboxed Portrait + Floating Holographic Live Chips -->
+        <div class="hero__stage reveal-hero" id="hero-parallax">
+          <div class="hero-holo-stage">
+            <div class="hero-holo-ring hero-holo-ring--outer" aria-hidden="true"></div>
+            <div class="hero-holo-ring hero-holo-ring--inner" aria-hidden="true"></div>
+            <div class="portrait-open__glow portrait-open__glow--blue" aria-hidden="true"></div>
+            <div class="portrait-open__glow portrait-open__glow--lime" aria-hidden="true"></div>
+
+            <img
+              src="assets/jithin-portrait.jpg"
+              alt="Jithin K — Mobile Application Developer"
+              class="portrait-open__img"
+              id="hero-image"
+            />
+
+            <!-- Floating 3D Spatial Telemetry Badges around Jithin -->
+            <div class="holo-chip holo-chip--1" data-depth="24">
+              <span class="holo-chip__dot holo-chip__dot--lime"></span>
+              <div>
+                <strong>Live GPS Tracking</strong>
+                <span>Auto-Recovers Offline</span>
+              </div>
+            </div>
+            <div class="holo-chip holo-chip--2" data-depth="-18">
+              <span class="holo-chip__dot holo-chip__dot--blue"></span>
+              <div>
+                <strong>85+ Screens Shipped</strong>
+                <span>EST · EMA · Callsouq</span>
+              </div>
+            </div>
+            <div class="holo-chip holo-chip--3" data-depth="16">
+              <span class="holo-chip__dot holo-chip__dot--lime"></span>
+              <div>
+                <strong>Android &amp; iOS</strong>
+                <span>Built for Daily Scale</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__scroll-bar container">
+        <a href="#portal" class="scroll-cue" aria-label="Scroll to dive inside the mobile experience">
+          <span class="scroll-cue__text">Scroll to dive inside the phone</span>
+          <span class="scroll-cue__line">
+            <span class="scroll-cue__pulse"></span>
+          </span>
+        </a>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         TRUST & BRAND STRIP — COMPANIES & PRODUCTS BUILT
+         ===================================================== -->
+    <section class="brand-strip" aria-label="Companies and Products">
+      <div class="container">
+        <p class="brand-strip__label">COMPANIES &amp; PRODUCTS I&rsquo;VE BUILT FOR</p>
+        <div class="brand-strip__row">
+          <!-- Company: Elanadu Milk -->
+          <a href="https://elanadu.com/" target="_blank" rel="noopener noreferrer" class="brand-pill brand-pill--product">
+            <div class="logo-plate logo-plate--wide">
+              <img src="assets/logos/elanadu-wordmark.png" alt="Elanadu Milk Pvt Ltd Logo" />
+            </div>
+            <div>
+              <strong>Elanadu Milk ↗</strong>
+              <span>Current Company</span>
+            </div>
+          </a>
+
+          <!-- Sub-Brand: Rich Dad Ice Creams (Elanadu) -->
+          <a href="https://richdadicecreams.com/" target="_blank" rel="noopener noreferrer" class="brand-pill brand-pill--product">
+            <div class="logo-plate logo-plate--square">
+              <img src="https://www.google.com/s2/favicons?domain=richdadicecreams.com&sz=128" alt="Rich Dad Ice Creams Logo" onerror="this.style.display='none';this.parentElement.textContent='RD';" />
+            </div>
+            <div>
+              <strong>Rich Dad ↗</strong>
+              <span>Elanadu Sub-Brand</span>
+            </div>
+          </a>
+
+          <!-- Product: EST -->
+          <button type="button" class="brand-pill brand-pill--product" data-jump-app="est">
+            <div class="logo-plate logo-plate--wide">
+              <img src="assets/logos/elanadu-wordmark.png" alt="EST Elanadu Logo" />
+            </div>
+            <div>
+              <strong>EST App</strong>
+              <span>Sales &amp; Live GPS</span>
+            </div>
+          </button>
+
+          <!-- Product: EMA -->
+          <button type="button" class="brand-pill brand-pill--product" data-jump-app="ema">
+            <div class="logo-plate logo-plate--wide">
+              <img src="assets/logos/ema-brand.png" alt="Elanadu EMA Logo" />
+            </div>
+            <div>
+              <strong>EMA App</strong>
+              <span>Marketing &amp; Routes</span>
+            </div>
+          </button>
+
+          <!-- Product: Callsouq -->
+          <button type="button" class="brand-pill brand-pill--product" data-jump-app="callsouq">
+            <div class="logo-plate logo-plate--wide">
+              <img src="https://www.callsouq.com/assets/img/logo/logo.png" alt="Callsouq Logo" onerror="this.style.display='none';this.parentElement.textContent='CALLSOUQ';" />
+            </div>
+            <div>
+              <strong>Callsouq</strong>
+              <span>3-App Shopping</span>
+            </div>
+          </button>
+
+          <!-- Company: Codeme Hub -->
+          <a href="https://codemehub.com/" target="_blank" rel="noopener noreferrer" class="brand-pill brand-pill--product">
+            <div class="logo-plate logo-plate--square">
+              <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=128" alt="Codeme Hub Logo" onerror="this.style.display='none';this.parentElement.textContent='CH';" />
+            </div>
+            <div>
+              <strong>Codeme Hub ↗</strong>
+              <span>Software Company</span>
+            </div>
+          </a>
+
+          <!-- Product: CH-CRM -->
+          <button type="button" class="brand-pill brand-pill--product" data-jump-app="chcrm">
+            <div class="logo-plate logo-plate--square">
+              <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=128" alt="CH-CRM Codeme Hub Logo" onerror="this.style.display='none';this.parentElement.textContent='CH';" />
+            </div>
+            <div>
+              <strong>CH-CRM</strong>
+              <span>Sales Automation</span>
+            </div>
+          </button>
+
+          <!-- Product: YChat -->
+          <button type="button" class="brand-pill brand-pill--product" data-jump-app="ychat">
+            <img src="assets/logos/ychat-logo.jpg" alt="YChat App Logo" class="brand-pill__logo brand-pill__logo--dark" />
+            <div>
+              <strong>YChat</strong>
+              <span>Chat &amp; Video Calls</span>
+            </div>
+          </button>
+
+          <!-- Company: Vitez Software -->
+          <div class="brand-pill brand-pill--company">
+            <div class="logo-plate logo-plate--wide">
+              <img src="assets/logos/vitez-logo.jpg" alt="Vitez Software Pvt Ltd Logo" />
+            </div>
+            <div>
+              <strong>Vitez Software</strong>
+              <span>Accounting App</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CHAPTER I — 3D "DIVE INSIDE THE MOBILE" SCROLL PORTAL
+         ===================================================== -->
+    <section class="portal-stage" id="portal">
+      <div class="portal-stage__sticky">
+        <div class="container portal-stage__inner">
+          <div class="portal-stage__header">
+            <p class="section-eyebrow">Interactive Experience</p>
+            <h2 class="section-title portal-stage__title">INSIDE A LIVING MOBILE SYSTEM</h2>
+            <p class="portal-stage__sub" id="portal-phase-text">
+              Scroll to explore what happens inside the apps I build — from non-stop live tracking to instant offline billing.
+            </p>
+          </div>
+
+          <!-- 3D Centerpiece Smartphone + Orbiting Holographic Callouts -->
+          <div class="portal-scene">
+            <!-- Left Floating Callouts (Peel out on scroll) -->
+            <div class="portal-callout portal-callout--tl" data-step="0">
+              <span class="portal-callout__badge">01 · OFFLINE-FIRST</span>
+              <h3>Never Stops Without Signal</h3>
+              <p>Sales, billing, and stock updates keep running in zero-network zones and sync automatically when back online.</p>
+            </div>
+
+            <div class="portal-callout portal-callout--bl" data-step="1">
+              <span class="portal-callout__badge">02 · LIVE FLEET GPS</span>
+              <h3>Unbreakable Live Tracking</h3>
+              <p>Tracks delivery routes even when the screen is locked and automatically resumes if the phone restarts.</p>
+            </div>
+
+            <!-- 3D Rotating Titanium Smartphone -->
+            <div class="phone-3d-wrap" id="portal-phone-wrap">
+              <div class="phone-3d" id="portal-phone">
+                <div class="phone-3d__bezel">
+                  <div class="phone-3d__island">
+                    <span class="phone-3d__camera"></span>
+                    <span class="phone-3d__live-dot"></span>
+                  </div>
+
+                  <!-- Live Animated Mobile OS Screen -->
+                  <div class="phone-screen" id="portal-screen">
+                    <div class="phone-statusbar">
+                      <span>9:41</span>
+                      <span class="phone-statusbar__sig">5G · LIVE</span>
+                    </div>
+
+                    <!-- Animated Radar / Route Map inside the Phone -->
+                    <div class="phone-os-hero">
+                      <div class="phone-os-pill" id="portal-os-pill">EST LIVE ENGINE · ACTIVE</div>
+                      <h4 class="phone-os-title" id="portal-os-title">Real-Time Route Sync</h4>
+
+                      <div class="phone-radar">
+                        <svg viewBox="0 0 220 120" class="phone-radar__svg">
+                          <defs>
+                            <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                              <stop offset="0%" stop-color="#1464BE" />
+                              <stop offset="100%" stop-color="#C8FF1A" />
+                            </linearGradient>
+                          </defs>
+                          <!-- Grid lines -->
+                          <path d="M0 30 H220 M0 60 H220 M0 90 H220 M55 0 V120 M110 0 V120 M165 0 V120" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+                          <!-- Glowing delivery route -->
+                          <path d="M18 96 C55 88, 62 34, 110 46 C152 56, 158 22, 202 28" fill="none" stroke="url(#routeGrad)" stroke-width="2.5" stroke-linecap="round" class="route-path" />
+                          <!-- Moving truck/van pulse dot -->
+                          <circle cx="110" cy="46" r="5" fill="#C8FF1A" class="route-dot" id="portal-route-dot" />
+                          <circle cx="110" cy="46" r="13" fill="rgba(200,255,26,0.22)" class="route-pulse" id="portal-route-pulse" />
+                          <!-- Stop markers -->
+                          <circle cx="18" cy="96" r="3.5" fill="#1464BE" />
+                          <circle cx="202" cy="28" r="3.5" fill="#C8FF1A" />
+                        </svg>
+                      </div>
+
+                      <!-- Live Mini Telemetry Tiles -->
+                      <div class="phone-mini-grid">
+                        <div class="phone-mini-tile">
+                          <span>SYNC</span>
+                          <strong class="text-lime">100%</strong>
+                        </div>
+                        <div class="phone-mini-tile">
+                          <span>RECEIPT</span>
+                          <strong>BT PRINT</strong>
+                        </div>
+                        <div class="phone-mini-tile">
+                          <span>SPEED</span>
+                          <strong class="text-lime">60 FPS</strong>
+                        </div>
+                      </div>
+
+                      <div class="phone-toast" id="portal-toast">
+                        <span class="status-dot"></span>
+                        <span id="portal-toast-text">Offline sale saved · Auto-syncing</span>
+                      </div>
+                    </div>
+
+                    <div class="phone-home-bar"></div>
+                  </div>
+                </div>
+                <div class="phone-3d__glare" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <!-- Right Floating Callouts -->
+            <div class="portal-callout portal-callout--tr" data-step="1">
+              <span class="portal-callout__badge">03 · INSTANT BILLING</span>
+              <h3>Bluetooth Receipt Printing</h3>
+              <p>Connects directly to pocket thermal printers so field staff print customer bills on the spot in seconds.</p>
+            </div>
+
+            <div class="portal-callout portal-callout--br" data-step="2">
+              <span class="portal-callout__badge">04 · EVERY PHONE</span>
+              <h3>Smooth on Budget Androids</h3>
+              <p>Engineered to feel fast and responsive on everyday company phones — not just expensive flagship devices.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CHAPTER II — STICKY 3D INTERACTIVE APP SIMULATOR
+         ===================================================== -->
+    <section class="systems" id="systems">
+      <div class="container">
+        <div class="systems__header">
+          <div>
+            <p class="section-eyebrow">Real Products · Interactive Preview</p>
+            <h2 class="section-title">EXPLORE MY APPS LIVE</h2>
+          </div>
+          <p class="systems__subtitle">
+            Scroll through each project — or tap the app tabs on the 3D phone to switch live screens.
+          </p>
+        </div>
+
+        <div class="cinema-grid">
+          <!-- Left: Scrollable Plain-English Project Cards -->
+          <div class="cinema-stories">
+            <!-- 01 EST -->
+            <article class="story-card spotlight-card is-active" data-app="est">
+              <div class="story-card__brand-row">
+                <div class="product-identity">
+                  <div class="logo-plate logo-plate--card">
+                    <img src="assets/logos/elanadu-wordmark.png" alt="Elanadu Logo" />
+                  </div>
+                  <div>
+                    <span class="story-card__index">01 · LIVE PRODUCT</span>
+                    <h3 class="story-card__title">EST — Elanadu Sales Tracking</h3>
+                  </div>
+                </div>
+                <div class="company-chip">
+                  <span>Elanadu Milk</span>
+                </div>
+              </div>
+              <p class="story-card__desc">
+                An 85+ screen mobile app used every day by field sales and delivery teams. Drivers track routes live on GPS, print instant Bluetooth customer receipts, transfer stock between vans, log mileage and expenses, and keep working even with zero internet.
+              </p>
+              <div class="visual-chips">
+                <span class="vchip vchip--lime">Live GPS Tracking</span>
+                <span class="vchip">Works 100% Offline</span>
+                <span class="vchip">Bluetooth Receipt Print</span>
+                <span class="vchip">85+ Screens</span>
+              </div>
+              <button class="pill-btn pill-btn--outline magnetic inspect-btn" data-project="est" type="button">
+                <span>See Technical Details</span>
+                <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 02 EMA -->
+            <article class="story-card spotlight-card" data-app="ema">
+              <div class="story-card__brand-row">
+                <div class="product-identity">
+                  <div class="logo-plate logo-plate--card">
+                    <img src="assets/logos/ema-brand.png" alt="Elanadu EMA Logo" />
+                  </div>
+                  <div>
+                    <span class="story-card__index">02 · LIVE PRODUCT</span>
+                    <h3 class="story-card__title">EMA — Elanadu Marketing App</h3>
+                  </div>
+                </div>
+                <div class="company-chip">
+                  <span>Elanadu Milk</span>
+                </div>
+              </div>
+              <p class="story-card__desc">
+                An all-in-one app for marketing teams to plan daily shop visits, track weekly targets, mark attendance with fake-GPS protection, onboard new retailers via QR scanning, take sales orders, and audit stock across 8 clean modules.
+              </p>
+              <div class="visual-chips">
+                <span class="vchip vchip--lime">8 App Modules</span>
+                <span class="vchip">Daily Route Maps</span>
+                <span class="vchip">QR Shop Scanner</span>
+                <span class="vchip">Fake-GPS Guard</span>
+              </div>
+              <button class="pill-btn pill-btn--outline magnetic inspect-btn" data-project="ema" type="button">
+                <span>See Technical Details</span>
+                <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 03 Callsouq -->
+            <article class="story-card spotlight-card" data-app="callsouq">
+              <div class="story-card__brand-row">
+                <div class="product-identity">
+                  <div class="logo-plate logo-plate--card">
+                    <img src="https://www.callsouq.com/assets/img/logo/logo.png" alt="Callsouq Official Logo" onerror="this.style.display='none';this.parentElement.textContent='CALLSOUQ';" />
+                  </div>
+                  <div>
+                    <span class="story-card__index">03 · 3-APP SUITE</span>
+                    <h3 class="story-card__title">Callsouq — Digital Commerce</h3>
+                  </div>
+                </div>
+                <a href="https://codemehub.com/" target="_blank" rel="noopener noreferrer" class="company-chip">
+                  <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=64" alt="Codeme Hub" class="company-chip__logo" onerror="this.style.display='none';" />
+                  <span>Codeme Hub ↗</span>
+                </a>
+              </div>
+              <p class="story-card__desc">
+                Three connected apps — for Suppliers, Local Shop Owners, and Customers — helping neighborhood shops and home sellers sell online with product videos, expiry alerts, local pickup or home delivery, promo codes, and smooth speed on budget phones.
+              </p>
+              <div class="visual-chips">
+                <span class="vchip vchip--lime">3 Connected Apps</span>
+                <span class="vchip">Multi-Cart Checkout</span>
+                <span class="vchip">Expiry Alerts</span>
+                <span class="vchip">Budget Phone Fast</span>
+              </div>
+              <div class="story-card__actions">
+                <button class="pill-btn pill-btn--outline magnetic inspect-btn" data-project="callsouq" type="button">
+                  <span>See Technical Details</span>
+                  <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                    <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                  </svg>
+                </button>
+                <a href="https://www.callsouq.com/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--ghost magnetic">
+                  <span>Visit callsouq.com ↗</span>
+                </a>
+              </div>
+            </article>
+
+            <!-- 04 CH-CRM -->
+            <article class="story-card spotlight-card" data-app="chcrm">
+              <div class="story-card__brand-row">
+                <div class="product-identity">
+                  <div class="logo-plate logo-plate--square">
+                    <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=128" alt="CH-CRM Codeme Hub Logo" onerror="this.style.display='none';this.parentElement.textContent='CH';" />
+                  </div>
+                  <div>
+                    <span class="story-card__index">04 · SALES CRM</span>
+                    <h3 class="story-card__title">CH-CRM — Lead Automation</h3>
+                  </div>
+                </div>
+                <a href="https://codemehub.com/" target="_blank" rel="noopener noreferrer" class="company-chip">
+                  <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=64" alt="Codeme Hub" class="company-chip__logo" onerror="this.style.display='none';" />
+                  <span>Codeme Hub ↗</span>
+                </a>
+              </div>
+              <p class="story-card__desc">
+                A smart sales management app that automatically assigns incoming customer inquiries to available agents, schedules client meetings on a shared calendar, saves voice-note follow-ups, and gives managers live conversion dashboards.
+              </p>
+              <div class="visual-chips">
+                <span class="vchip vchip--lime">Auto Lead Routing</span>
+                <span class="vchip">Meeting Calendar</span>
+                <span class="vchip">Voice Follow-Ups</span>
+                <span class="vchip">Live Dashboards</span>
+              </div>
+              <button class="pill-btn pill-btn--outline magnetic inspect-btn" data-project="chcrm" type="button">
+                <span>See Technical Details</span>
+                <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+
+            <!-- 05 YChat -->
+            <article class="story-card spotlight-card" data-app="ychat">
+              <div class="story-card__brand-row">
+                <div class="product-identity">
+                  <img src="assets/logos/ychat-logo.jpg" alt="YChat Official Logo" class="product-identity__icon product-identity__icon--dark" />
+                  <div>
+                    <span class="story-card__index">05 · REALTIME APP</span>
+                    <h3 class="story-card__title">YChat — Chat &amp; Video Calls</h3>
+                  </div>
+                </div>
+                <div class="company-chip">
+                  <span class="monogram-badge monogram-badge--xs monogram-badge--lime">JK</span>
+                  <span>Flagship Build</span>
+                </div>
+              </div>
+              <p class="story-card__desc">
+                A sleek modern messaging app built from scratch with secure Google &amp; email login, instant one-on-one chat, push notifications, 24-hour auto-disappearing photo/video stories, and crystal-clear live audio &amp; video calling.
+              </p>
+              <div class="visual-chips">
+                <span class="vchip vchip--lime">HD Audio &amp; Video</span>
+                <span class="vchip">24h Auto Stories</span>
+                <span class="vchip">Instant Push Alerts</span>
+                <span class="vchip">Google Sign-In</span>
+              </div>
+              <button class="pill-btn pill-btn--outline magnetic inspect-btn" data-project="ychat" type="button">
+                <span>See Technical Details</span>
+                <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+            </article>
+          </div>
+
+          <!-- Right: Sticky Living 3D Phone Simulator -->
+          <div class="cinema-device">
+            <div class="cinema-device__sticky">
+              <div class="phone-3d phone-3d--showcase" id="showcase-phone">
+                <div class="phone-3d__bezel">
+                  <div class="phone-3d__island">
+                    <span class="phone-3d__camera"></span>
+                    <span class="phone-3d__live-dot"></span>
+                  </div>
+
+                  <div class="phone-screen phone-screen--showcase">
+                    <div class="phone-statusbar">
+                      <span>9:41</span>
+                      <span class="phone-statusbar__sig" id="sim-app-badge">EST LIVE</span>
+                    </div>
+
+                    <!-- Dynamic Interactive App Screen Container -->
+                    <div class="sim-viewport" id="sim-viewport">
+                      <!-- Screen 1: EST -->
+                      <div class="sim-screen is-active" data-sim="est">
+                        <div class="sim-app-bar">
+                          <div class="logo-plate logo-plate--phone">
+                            <img src="assets/logos/elanadu-wordmark.png" alt="Elanadu Logo" />
+                          </div>
+                          <div>
+                            <span class="sim-kicker">EST · SALES TRACKING</span>
+                            <h4>Live Fleet &amp; Billing</h4>
+                          </div>
+                        </div>
+                        <div class="sim-vehicle-stage">
+                          <img src="assets/logos/elanadu-vehicle.png" alt="Elanadu Delivery Vehicle" class="sim-vehicle-img" />
+                          <div class="sim-vehicle-badge">
+                            <span class="sim-pulse-dot"></span>
+                            <span>GPS Active · Offline Ready</span>
+                          </div>
+                        </div>
+                        <div class="sim-list">
+                          <div class="sim-row"><span>Daily Sales Synced</span><strong class="text-lime">Offline OK</strong></div>
+                          <div class="sim-row"><span>Thermal Receipt</span><strong>BT Ready</strong></div>
+                          <div class="sim-row"><span>Van Stock Transfer</span><strong class="text-lime">Verified</strong></div>
+                        </div>
+                      </div>
+
+                      <!-- Screen 2: EMA -->
+                      <div class="sim-screen" data-sim="ema">
+                        <div class="sim-app-bar">
+                          <div class="logo-plate logo-plate--phone">
+                            <img src="assets/logos/ema-brand.png" alt="Elanadu EMA Logo" />
+                          </div>
+                          <div>
+                            <span class="sim-kicker">ELANADU · EMA</span>
+                            <h4>Daily Route &amp; QR Scan</h4>
+                          </div>
+                        </div>
+                        <div class="sim-qr-box">
+                          <div class="sim-qr-laser"></div>
+                          <span>Scanning Retailer QR Code...</span>
+                        </div>
+                        <div class="sim-list">
+                          <div class="sim-row"><span>Weekly Target</span><strong class="text-lime">92% Hit</strong></div>
+                          <div class="sim-row"><span>Attendance Check-In</span><strong>GPS Verified</strong></div>
+                          <div class="sim-row"><span>Active Modules</span><strong class="text-lime">8 / 8</strong></div>
+                        </div>
+                      </div>
+
+                      <!-- Screen 3: Callsouq -->
+                      <div class="sim-screen" data-sim="callsouq">
+                        <div class="sim-app-bar">
+                          <div class="logo-plate logo-plate--phone">
+                            <img src="https://www.callsouq.com/assets/img/logo/logo.png" alt="Callsouq Logo" onerror="this.style.display='none';this.parentElement.textContent='CALLSOUQ';" />
+                          </div>
+                          <div>
+                            <span class="sim-kicker">CALLSOUQ.COM</span>
+                            <h4>3-App Commerce Flow</h4>
+                          </div>
+                        </div>
+                        <div class="sim-flow">
+                          <div class="sim-flow-node">Supplier</div>
+                          <span class="sim-flow-arrow">→</span>
+                          <div class="sim-flow-node sim-flow-node--lime">Shop</div>
+                          <span class="sim-flow-arrow">→</span>
+                          <div class="sim-flow-node">Customer</div>
+                        </div>
+                        <div class="sim-list">
+                          <div class="sim-row"><span>Multi-Cart Checkout</span><strong class="text-lime">Active</strong></div>
+                          <div class="sim-row"><span>Expiry Alert Engine</span><strong>Live Push</strong></div>
+                          <div class="sim-row"><span>Low-End Android</span><strong class="text-lime">Optimized</strong></div>
+                        </div>
+                      </div>
+
+                      <!-- Screen 4: CH-CRM -->
+                      <div class="sim-screen" data-sim="chcrm">
+                        <div class="sim-app-bar">
+                          <div class="logo-plate logo-plate--square">
+                            <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=128" alt="CH-CRM Codeme Hub Logo" onerror="this.style.display='none';this.parentElement.textContent='CH';" />
+                          </div>
+                          <div>
+                            <span class="sim-kicker">CODEME HUB · CH-CRM</span>
+                            <h4>Smart Lead Routing</h4>
+                          </div>
+                        </div>
+                        <div class="sim-bars">
+                          <div class="sim-bar" style="--h: 48%"></div>
+                          <div class="sim-bar" style="--h: 68%"></div>
+                          <div class="sim-bar" style="--h: 82%"></div>
+                          <div class="sim-bar sim-bar--lime" style="--h: 96%"></div>
+                        </div>
+                        <div class="sim-list">
+                          <div class="sim-row"><span>New Lead Assigned</span><strong class="text-lime">0.4 sec</strong></div>
+                          <div class="sim-row"><span>Voice Note Follow-Up</span><strong>Attached</strong></div>
+                          <div class="sim-row"><span>Meeting Calendar</span><strong class="text-lime">Synced</strong></div>
+                        </div>
+                      </div>
+
+                      <!-- Screen 5: YChat -->
+                      <div class="sim-screen" data-sim="ychat">
+                        <div class="sim-app-bar">
+                          <img src="assets/logos/ychat-logo.jpg" alt="YChat Logo" class="sim-app-bar__icon sim-app-bar__icon--dark" />
+                          <div>
+                            <span class="sim-kicker">YCHAT REALTIME</span>
+                            <h4>Messaging &amp; Video Call</h4>
+                          </div>
+                        </div>
+                        <div class="sim-call-card">
+                          <div class="sim-call-avatar">JK</div>
+                          <div>
+                            <strong>Incoming Video Call</strong>
+                            <span class="text-lime">HD Audio &amp; Video · Live</span>
+                          </div>
+                        </div>
+                        <div class="sim-list">
+                          <div class="sim-row"><span>24h Status Stories</span><strong class="text-lime">Auto-Expire</strong></div>
+                          <div class="sim-row"><span>Push Notifications</span><strong>Instant</strong></div>
+                          <div class="sim-row"><span>Google Sign-In</span><strong class="text-lime">Secured</strong></div>
+                        </div>
+                      </div>
+                    </div>
+
+                    <!-- Interactive App Switcher Dock inside the 3D Phone -->
+                    <div class="sim-dock" role="tablist" aria-label="Switch live app preview">
+                      <button type="button" class="sim-dock__btn is-active" data-sim-target="est">EST</button>
+                      <button type="button" class="sim-dock__btn" data-sim-target="ema">EMA</button>
+                      <button type="button" class="sim-dock__btn" data-sim-target="callsouq">Shop</button>
+                      <button type="button" class="sim-dock__btn" data-sim-target="chcrm">CRM</button>
+                      <button type="button" class="sim-dock__btn" data-sim-target="ychat">Chat</button>
+                    </div>
+                  </div>
+                </div>
+                <div class="phone-3d__glare" aria-hidden="true"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CHAPTER III — WORK EXPERIENCE & EDUCATION
+         ===================================================== -->
+    <section class="journey" id="journey">
+      <div class="container">
+        <div class="journey__header">
+          <p class="section-eyebrow">Career Track</p>
+          <h2 class="section-title">WORK EXPERIENCE</h2>
+        </div>
+
+        <div class="timeline" id="timeline">
+          <div class="timeline__track" aria-hidden="true">
+            <div class="timeline__fill" id="timeline-fill"></div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__dot timeline__dot--active"></div>
+            <div class="timeline__date">Sep 2025 — Present</div>
+            <div class="timeline__card spotlight-card">
+              <div class="timeline__head">
+                <div class="timeline__logo-box timeline__logo-box--wide">
+                  <img src="assets/logos/elanadu-wordmark.png" alt="Elanadu Milk Pvt Ltd Logo" />
+                </div>
+                <div>
+                  <span class="timeline__badge timeline__badge--live">Current Role</span>
+                  <h3 class="timeline__role">Mobile Application Developer</h3>
+                  <p class="timeline__org">Elanadu Milk Pvt Ltd · Full-time · Thrissur, Kerala</p>
+                </div>
+              </div>
+              <p class="timeline__desc">
+                Building and scaling two major company-wide mobile apps: EST (Elanadu Sales Tracking — 85+ screens for offline sales, live vehicle GPS tracking, and Bluetooth receipt printing) and EMA (Elanadu Marketing App — 8 modules for daily routes, shop onboarding, attendance, and reporting).
+              </p>
+              <div class="timeline__products">
+                <span class="mini-prod">EST — Elanadu Sales Tracking</span>
+                <span class="mini-prod">EMA — Elanadu Marketing App</span>
+                <span class="mini-prod">Rich Dad (Elanadu Sub-Brand)</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Jul 2024 — Sep 2025</div>
+            <div class="timeline__card spotlight-card">
+              <div class="timeline__head">
+                <a href="https://codemehub.com/" target="_blank" rel="noopener noreferrer" class="timeline__logo-box timeline__logo-box--white" title="Visit codemehub.com">
+                  <img src="https://www.google.com/s2/favicons?domain=codemehub.com&sz=128" alt="Codeme Hub Logo" onerror="this.style.display='none';this.parentElement.textContent='CH';" />
+                </a>
+                <div>
+                  <span class="timeline__badge">1 yr 3 mos</span>
+                  <h3 class="timeline__role">Mobile Application Developer</h3>
+                  <p class="timeline__org"><a href="https://codemehub.com/" target="_blank" rel="noopener noreferrer" class="text-lime">Codeme Hub International Pvt Ltd ↗</a> · Full-time</p>
+                </div>
+              </div>
+              <p class="timeline__desc">
+                Built the 3-app Callsouq online shopping platform (for Suppliers, Shop Owners, and Customers) and helped build CH-CRM — automating customer lead assignment, meeting schedules, voice-note follow-ups, and live sales dashboards.
+              </p>
+              <div class="timeline__products">
+                <span class="mini-prod">Callsouq (3 Apps)</span>
+                <span class="mini-prod">CH-CRM Platform</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">Dec 2023 — Jun 2024</div>
+            <div class="timeline__card spotlight-card">
+              <div class="timeline__head">
+                <div class="timeline__logo-box timeline__logo-box--wide">
+                  <img src="assets/logos/vitez-logo.jpg" alt="Vitez Software Pvt Ltd Logo" />
+                </div>
+                <div>
+                  <span class="timeline__badge">7 mos · Internship</span>
+                  <h3 class="timeline__role">Mobile Application Developer</h3>
+                  <p class="timeline__org">Vitez Software Private Limited (Tech Vitez International)</p>
+                </div>
+              </div>
+              <p class="timeline__desc">
+                Built key screens and features for a business Accounting App — including customer ledgers, balance sheets, transaction logs, and visual financial dashboards.
+              </p>
+              <div class="timeline__products">
+                <span class="mini-prod">Accounting App</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline__item">
+            <div class="timeline__dot"></div>
+            <div class="timeline__date">2019 — 2022</div>
+            <div class="timeline__card spotlight-card">
+              <div class="timeline__head">
+                <a href="https://uoc.ac.in/" target="_blank" rel="noopener noreferrer" class="timeline__logo-box timeline__logo-box--white" title="University of Calicut">
+                  <img src="https://www.google.com/s2/favicons?domain=uoc.ac.in&sz=128" alt="University of Calicut Logo" onerror="this.style.display='none';this.parentElement.textContent='UOC';" />
+                </a>
+                <div>
+                  <span class="timeline__badge">Education</span>
+                  <h3 class="timeline__role">B.Com, Computer Application</h3>
+                  <p class="timeline__org">PVS Arts &amp; Science College · <a href="https://uoc.ac.in/" target="_blank" rel="noopener noreferrer" class="text-lime">University of Calicut ↗</a></p>
+                </div>
+              </div>
+              <p class="timeline__desc">
+                Combines business &amp; accounting education (B.Com Computer Application, 2019–2022) with Flutter App Development training and a Professional Diploma in Enterprise Network Engineering.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CHAPTER IV — SKILLS & CAPABILITIES
+         ===================================================== -->
+    <section class="stack" id="stack">
+      <div class="container">
+        <div class="stack__header">
+          <div>
+            <p class="section-eyebrow">Tools &amp; Capabilities</p>
+            <h2 class="section-title">SKILLS &amp; TECH</h2>
+          </div>
+
+          <div class="stack__filters" role="tablist" aria-label="Filter skills">
+            <button class="filter-pill is-active" data-filter="all" role="tab" aria-selected="true">All</button>
+            <button class="filter-pill" data-filter="core" role="tab" aria-selected="false">Mobile Apps</button>
+            <button class="filter-pill" data-filter="data" role="tab" aria-selected="false">Offline &amp; Cloud</button>
+            <button class="filter-pill" data-filter="ai" role="tab" aria-selected="false">AI &amp; Creative</button>
+            <button class="filter-pill" data-filter="craft" role="tab" aria-selected="false">Dev Tools</button>
+          </div>
+        </div>
+
+        <div class="stack__grid" id="stack-grid">
+          <div class="skill-tile spotlight-card" data-cat="core">
+            <span class="skill-tile__cat">Mobile Apps</span>
+            <h3 class="skill-tile__name">Flutter &amp; Dart</h3>
+            <p class="skill-tile__note">One fast codebase for both Android &amp; iOS apps</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="core">
+            <span class="skill-tile__cat">Reliability</span>
+            <h3 class="skill-tile__name">Live GPS &amp; Thermal Printing</h3>
+            <p class="skill-tile__note">Background vehicle tracking &amp; Bluetooth receipt printers</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="data">
+            <span class="skill-tile__cat">Offline &amp; Cloud</span>
+            <h3 class="skill-tile__name">Offline-First Storage</h3>
+            <p class="skill-tile__note">Apps that keep working without internet &amp; auto-sync</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="data">
+            <span class="skill-tile__cat">Offline &amp; Cloud</span>
+            <h3 class="skill-tile__name">Firebase &amp; Live Alerts</h3>
+            <p class="skill-tile__note">Instant chat, secure login, push alerts &amp; analytics</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="core">
+            <span class="skill-tile__cat">Architecture</span>
+            <h3 class="skill-tile__name">Clean Architecture · BLoC · Provider</h3>
+            <p class="skill-tile__note">Organized code that scales cleanly for large teams</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="data">
+            <span class="skill-tile__cat">Data &amp; APIs</span>
+            <h3 class="skill-tile__name">SQLite · Hive · REST APIs</h3>
+            <p class="skill-tile__note">Fast local databases &amp; reliable server connections</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="core">
+            <span class="skill-tile__cat">Communication</span>
+            <h3 class="skill-tile__name">Audio/Video Calls &amp; QR Scan</h3>
+            <p class="skill-tile__note">ZegoCloud live calling &amp; instant shop QR scanners</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="ai">
+            <span class="skill-tile__cat">AI Engineering</span>
+            <h3 class="skill-tile__name">Claude · Antigravity · Copilot</h3>
+            <p class="skill-tile__note">AI-native coding agents &amp; rapid product architecture</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="ai">
+            <span class="skill-tile__cat">AI Voice &amp; Audio</span>
+            <h3 class="skill-tile__name">ElevenLabs</h3>
+            <p class="skill-tile__note">Realistic AI voice generation &amp; audio workflows</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="ai">
+            <span class="skill-tile__cat">AI Media</span>
+            <h3 class="skill-tile__name">AI Video Generation &amp; Editing</h3>
+            <p class="skill-tile__note">Modern AI-powered video production, promos &amp; edits</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="craft">
+            <span class="skill-tile__cat">API &amp; Testing</span>
+            <h3 class="skill-tile__name">Postman · VS Code · Android Studio</h3>
+            <p class="skill-tile__note">API testing, debugging &amp; production build tooling</p>
+          </div>
+          <div class="skill-tile spotlight-card" data-cat="craft">
+            <span class="skill-tile__cat">Design &amp; Version Control</span>
+            <h3 class="skill-tile__name">Figma · Git · GitHub · GitLab</h3>
+            <p class="skill-tile__note">Polished UI design &amp; professional team workflows</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================
+         CHAPTER V — CONTACT FINALE
+         ===================================================== -->
+    <section class="contact" id="contact">
+      <div class="contact__glow" aria-hidden="true"></div>
+      <div class="container contact__inner">
+        <p class="section-eyebrow">Let&rsquo;s Work Together</p>
+        <h2 class="contact__title">
+          NEED A RELIABLE<br />
+          <span class="contact__title-accent">MOBILE APP?</span>
+        </h2>
+        <p class="contact__sub">
+          Whether you&rsquo;re hiring for a mobile developer role or building a business-critical Android &amp; iOS app — let&rsquo;s talk.
+        </p>
+
+        <div class="contact__actions">
+          <a
+            href="mailto:jithinkjclt@gmail.com?subject=Let's%20build%20something%20together%20%E2%80%94%20saw%20your%20portfolio&body=Hey%20Jithin%2C%0A%0AJust%20explored%20your%20portfolio%20%E2%80%94%20loved%20seeing%20the%20real-world%20scale%20behind%20EST%2C%20EMA%2C%20and%20Callsouq.%0A%0AI'd%20love%20to%20talk%20about%3A%0A%E2%86%92%20%5BHiring%20%2F%20Building%20an%20App%20%2F%20Collaboration%5D%0A%0AWhen's%20a%20good%20time%20for%20a%20quick%20chat%3F%0A%0ACheers%2C%0A%5BYour%20Name%5D"
+            class="pill-btn pill-btn--lime magnetic"
+            id="email-draft-btn"
+            data-strength="0.22"
+          >
+            <span>jithinkjclt@gmail.com</span>
+            <svg class="pill-btn__arrow" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M5 12h14M13 5l7 7-7 7" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/jithincalicut/" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--ghost magnetic" data-strength="0.18">
+            <span>LinkedIn</span>
+          </a>
+          <a href="https://github.com/jithinkjclt" target="_blank" rel="noopener noreferrer" class="pill-btn pill-btn--ghost magnetic" data-strength="0.18">
+            <span>GitHub</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand">JITHIN K · MOBILE APP DEVELOPER</span>
+      <span class="footer__copy">Android &amp; iOS Business Systems · Built for Reliability.</span>
+    </div>
+  </footer>
+
+  <!-- Interactive Technical Architecture Modal -->
+  <div class="modal" id="project-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal__backdrop" id="modal-backdrop"></div>
+    <div class="modal__panel">
+      <button class="modal__close" id="modal-close" aria-label="Close Technical Details">&times;</button>
+      <p class="section-eyebrow" id="modal-eyebrow">Technical Breakdown</p>
+      <h3 class="modal__title" id="modal-title"></h3>
+      <p class="modal__summary" id="modal-summary"></p>
+
+      <div class="modal__columns">
+        <div class="modal__block">
+          <h4>The Business Problem</h4>
+          <p id="modal-challenge"></p>
+        </div>
+        <div class="modal__block">
+          <h4>How I Built It</h4>
+          <p id="modal-solution"></p>
+        </div>
+      </div>
+
+      <div class="modal__stack" id="modal-stack"></div>
+    </div>
+  </div>
+
+  <!-- GSAP + ScrollTrigger (with graceful built-in fallback) -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+  <script src="app.js" defer></script>
+</body>
+</html>
