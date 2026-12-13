@@ -36,7 +36,8 @@
     let height = (canvas.height = window.innerHeight);
 
     const mouse = { x: 0, y: 0 };
-    const starCount = Math.min(110, Math.floor((width * height) / 14000));
+    const isSmallScreen = width < 768;
+    const starCount = Math.min(isSmallScreen ? 42 : 110, Math.floor((width * height) / (isSmallScreen ? 18000 : 14000)));
     const depth = 1100;
 
     const stars = Array.from({ length: starCount }, (_, i) => ({
@@ -200,15 +201,28 @@
   function closeMobileDrawer() {
     if (!mobileDrawer || !mobileMenuBtn) return;
     mobileDrawer.classList.remove('is-open');
+    mobileMenuBtn.classList.remove('is-open');
     mobileDrawer.setAttribute('aria-hidden', 'true');
     mobileMenuBtn.setAttribute('aria-expanded', 'false');
+    const openModalEl = document.getElementById('project-modal');
+    if (!openModalEl || !openModalEl.classList.contains('is-open')) {
+      document.body.style.overflow = '';
+    }
   }
 
   if (mobileMenuBtn && mobileDrawer) {
     mobileMenuBtn.addEventListener('click', () => {
       const open = mobileDrawer.classList.toggle('is-open');
+      mobileMenuBtn.classList.toggle('is-open', open);
       mobileDrawer.setAttribute('aria-hidden', String(!open));
       mobileMenuBtn.setAttribute('aria-expanded', String(open));
+      document.body.style.overflow = open ? 'hidden' : '';
+    });
+
+    mobileDrawer.addEventListener('click', (e) => {
+      if (e.target === mobileDrawer) {
+        closeMobileDrawer();
+      }
     });
   }
 
@@ -248,6 +262,40 @@
     },
   ];
 
+  function applyPortalState(idx) {
+    const state = portalStates[idx];
+    if (!state) return;
+    if (portalOsPill) portalOsPill.textContent = state.pill;
+    if (portalOsTitle) portalOsTitle.textContent = state.title;
+    if (portalToastText) portalToastText.textContent = state.toast;
+    if (portalRouteDot) {
+      portalRouteDot.setAttribute('cx', state.x);
+      portalRouteDot.setAttribute('cy', state.y);
+    }
+    if (portalRoutePulse) {
+      portalRoutePulse.setAttribute('cx', state.x);
+      portalRoutePulse.setAttribute('cy', state.y);
+    }
+  }
+
+  // On mobile/tablet where sticky scroll portal is stacked, keep the 3D phone screen alive
+  let mobilePortalIdx = 0;
+  if (portalPhone && !prefersReducedMotion) {
+    portalPhone.addEventListener('click', () => {
+      if (window.innerWidth <= 1024) {
+        mobilePortalIdx = (mobilePortalIdx + 1) % portalStates.length;
+        applyPortalState(mobilePortalIdx);
+      }
+    });
+
+    window.setInterval(() => {
+      if (window.innerWidth <= 1024) {
+        mobilePortalIdx = (mobilePortalIdx + 1) % portalStates.length;
+        applyPortalState(mobilePortalIdx);
+      }
+    }, 3600);
+  }
+
   /* ------------------------------------------------------------------------
      7. CHAPTER II — STICKY 3D INTERACTIVE APP SIMULATOR
      ------------------------------------------------------------------------ */
@@ -279,7 +327,7 @@
       simAppBadge.textContent = simBadges[appKey];
     }
 
-    if (showcasePhone && triggerTilt && !prefersReducedMotion) {
+    if (showcasePhone && triggerTilt && !prefersReducedMotion && window.innerWidth > 1024) {
       showcasePhone.style.transform = 'rotateY(-12deg) rotateX(4deg) scale(1.02)';
       window.setTimeout(() => {
         showcasePhone.style.transform = 'rotateY(-4deg) rotateX(2deg) scale(1)';
@@ -299,7 +347,10 @@
       const targetCard = document.querySelector(`.story-card[data-app="${appKey}"]`);
       const targetEl = targetCard || document.getElementById('systems');
       if (targetEl) {
-        targetEl.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth', block: 'center' });
+        targetEl.scrollIntoView({
+          behavior: prefersReducedMotion ? 'auto' : 'smooth',
+          block: window.innerWidth <= 768 ? 'start' : 'center',
+        });
       }
     });
   });
@@ -347,36 +398,29 @@
     }
 
     // Chapter I: 3D Phone Portal Zoom & Rotate on Scroll
-    if (portalStage && portalPhone && window.innerWidth > 1024) {
-      const rect = portalStage.getBoundingClientRect();
-      const scrollable = Math.max(1, portalStage.offsetHeight - window.innerHeight);
-      const p = Math.min(1, Math.max(0, -rect.top / scrollable));
+    if (portalStage && portalPhone) {
+      if (window.innerWidth > 1024) {
+        const rect = portalStage.getBoundingClientRect();
+        const scrollable = Math.max(1, portalStage.offsetHeight - window.innerHeight);
+        const p = Math.min(1, Math.max(0, -rect.top / scrollable));
 
-      if (!prefersReducedMotion) {
-        const rotY = -18 + p * 36; // rotates smoothly from -18deg -> +18deg
-        const rotX = 12 - p * 14;  // tilts upright as you dive in
-        const scale = 0.92 + Math.sin(p * Math.PI) * 0.16;
-        portalPhone.style.transform = `rotateY(${rotY.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
-      }
+        if (!prefersReducedMotion) {
+          const rotY = -18 + p * 36; // rotates smoothly from -18deg -> +18deg
+          const rotX = 12 - p * 14;  // tilts upright as you dive in
+          const scale = 0.92 + Math.sin(p * Math.PI) * 0.16;
+          portalPhone.style.transform = `rotateY(${rotY.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg) scale(${scale.toFixed(3)})`;
+        }
 
-      const phaseIdx = Math.min(2, Math.floor(p * 3));
-      const state = portalStates[phaseIdx];
-      if (portalOsPill) portalOsPill.textContent = state.pill;
-      if (portalOsTitle) portalOsTitle.textContent = state.title;
-      if (portalToastText) portalToastText.textContent = state.toast;
-      if (portalRouteDot) {
-        portalRouteDot.setAttribute('cx', state.x);
-        portalRouteDot.setAttribute('cy', state.y);
-      }
-      if (portalRoutePulse) {
-        portalRoutePulse.setAttribute('cx', state.x);
-        portalRoutePulse.setAttribute('cy', state.y);
-      }
+        const phaseIdx = Math.min(2, Math.floor(p * 3));
+        applyPortalState(phaseIdx);
 
-      portalCallouts.forEach((card) => {
-        const step = parseInt(card.dataset.step || '0', 10);
-        card.classList.toggle('is-active', p > step * 0.25 + 0.05);
-      });
+        portalCallouts.forEach((card) => {
+          const step = parseInt(card.dataset.step || '0', 10);
+          card.classList.toggle('is-active', p > step * 0.25 + 0.05);
+        });
+      } else {
+        portalPhone.style.transform = '';
+      }
     }
 
     // Chapter III: Glowing Timeline Spine
